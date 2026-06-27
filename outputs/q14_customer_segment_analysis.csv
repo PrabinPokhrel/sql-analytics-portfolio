@@ -1,0 +1,4 @@
+segment,customers,total_orders,orders_per_customer,total_revenue,revenue_per_customer,avg_order_value,profit_margin_pct,avg_discount_pct
+Consumer,311,2394,7.7,11262566.32,36214.04,4704.5,13.8,10.3
+Corporate,341,1829,5.4,8456144.8,24798.08,4623.37,14.0,10.8
+Home Office,315,777,2.5,3718546.99,11804.91,4785.77,14.1,10.7

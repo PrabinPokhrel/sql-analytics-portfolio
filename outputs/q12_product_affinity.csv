@@ -1,0 +1,16 @@
+sub_cat_1,sub_cat_2,co_occurrences
+Binders,Storage,521
+Bookcases,Binders,494
+Bookcases,Storage,494
+Accessories,Binders,423
+Accessories,Storage,405
+Accessories,Bookcases,394
+Chairs,Binders,394
+Binders,Art,378
+Computers,Binders,377
+Computers,Storage,362
+Tables,Storage,359
+Binders,Paper,355
+Computers,Bookcases,355
+Tables,Binders,352
+Phones,Storage,351

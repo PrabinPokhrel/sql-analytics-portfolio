@@ -1,0 +1,11 @@
+customer_id,customer_name,country,segment,total_orders,lifetime_revenue,lifetime_profit,avg_order_value
+752,Helena Larsson,Denmark,Corporate,16,99279.27,13514.2,6204.95
+896,Karl Persson,France,Corporate,17,94315.3,13601.26,5547.96
+444,Helena Lindstrom,France,Consumer,14,89602.69,12470.16,6400.19
+656,Lina Andersson,Finland,Consumer,11,88354.93,14043.83,8032.27
+117,Lina Andersson,Norway,Consumer,12,86849.26,13145.24,7237.44
+77,Ingrid Larsson,Netherlands,Consumer,13,83016.52,11447.82,6385.89
+125,Lars Eriksson,Netherlands,Consumer,10,79763.3,9658.99,7976.33
+127,Helena Nilsson,Netherlands,Corporate,11,79234.04,13692.96,7203.09
+209,Maria Nilsson,France,Consumer,11,79038.72,12539.76,7185.34
+190,Lina Pettersson,Sweden,Consumer,7,76802.02,9307.57,10971.72

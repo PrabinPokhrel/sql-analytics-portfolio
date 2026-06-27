@@ -1,0 +1,968 @@
+customer_id,customer_name,segment,recency_days,frequency,monetary,r_score,f_score,m_score,rfm_total,rfm_segment
+833,Magnus Johansson,Consumer,58,12,44088.97,4,4,4,12,Champions
+41,Nils Jonsson,Consumer,56,10,56056.97,4,4,4,12,Champions
+430,Ingrid Persson,Corporate,55,8,58495.53,4,4,4,12,Champions
+685,Maria Pettersson,Consumer,52,11,72912.94,4,4,4,12,Champions
+933,Ingrid Johansson,Corporate,51,10,57929.04,4,4,4,12,Champions
+546,Karl Holm,Consumer,51,12,47173.58,4,4,4,12,Champions
+286,Lina Lindstrom,Consumer,48,8,43833.49,4,4,4,12,Champions
+486,Karin Eriksson,Consumer,48,13,66013.73,4,4,4,12,Champions
+386,Maria Gustafsson,Consumer,47,8,42474.24,4,4,4,12,Champions
+832,Peter Svensson,Consumer,46,9,38422.87,4,4,4,12,Champions
+552,Lars Jonsson,Consumer,45,9,38877.82,4,4,4,12,Champions
+295,Lars Larsson,Consumer,43,8,51837.58,4,4,4,12,Champions
+444,Helena Lindstrom,Consumer,43,14,89602.69,4,4,4,12,Champions
+779,Anna Jonsson,Consumer,42,8,43116.54,4,4,4,12,Champions
+329,Lina Jonsson,Consumer,42,10,36210.43,4,4,4,12,Champions
+599,Johan Pettersson,Consumer,41,8,55463.85,4,4,4,12,Champions
+987,Peter Persson,Consumer,40,9,38971.6,4,4,4,12,Champions
+651,Anna Andersson,Consumer,40,9,48044.3,4,4,4,12,Champions
+941,Karl Johansson,Consumer,40,10,52094.22,4,4,4,12,Champions
+341,Sara Svensson,Consumer,40,10,64022.07,4,4,4,12,Champions
+161,Karl Eriksson,Consumer,39,8,40920.63,4,4,4,12,Champions
+640,Johan Larsson,Consumer,32,8,41219.2,4,4,4,12,Champions
+673,Emma Eriksson,Consumer,31,8,53691.25,4,4,4,12,Champions
+923,Nils Svensson,Consumer,31,9,54666.2,4,4,4,12,Champions
+38,Helena Nilsson,Corporate,30,8,45416.63,4,4,4,12,Champions
+555,Johan Persson,Consumer,30,11,51631.9,4,4,4,12,Champions
+127,Helena Nilsson,Corporate,30,11,79234.04,4,4,4,12,Champions
+284,Nils Karlsson,Consumer,29,9,74369.85,4,4,4,12,Champions
+740,Karl Karlsson,Corporate,29,11,45208.77,4,4,4,12,Champions
+510,Magnus Karlsson,Consumer,28,7,34013.22,4,4,4,12,Champions
+522,Ingrid Jonsson,Consumer,27,12,49623.85,4,4,4,12,Champions
+898,Magnus Lindstrom,Corporate,24,8,52016.71,4,4,4,12,Champions
+734,Lars Lindstrom,Consumer,24,8,54114.93,4,4,4,12,Champions
+869,Sofia Persson,Consumer,24,10,47635.72,4,4,4,12,Champions
+260,Sofia Larsson,Consumer,24,10,54684.17,4,4,4,12,Champions
+565,Lina Pettersson,Consumer,24,11,38899.44,4,4,4,12,Champions
+786,Magnus Andersson,Consumer,23,9,63246.52,4,4,4,12,Champions
+646,Sofia Karlsson,Consumer,23,12,54533.99,4,4,4,12,Champions
+526,Helena Olsson,Corporate,22,7,47531.65,4,4,4,12,Champions
+858,Magnus Olsson,Consumer,21,8,39665.7,4,4,4,12,Champions
+145,Anna Gustafsson,Consumer,19,8,36268.83,4,4,4,12,Champions
+881,Mikael Nilsson,Consumer,19,8,45563.16,4,4,4,12,Champions
+319,Peter Gustafsson,Consumer,19,13,69785.49,4,4,4,12,Champions
+391,Lars Pettersson,Consumer,19,13,75054.42,4,4,4,12,Champions
+311,Anna Lindstrom,Consumer,17,14,72331.21,4,4,4,12,Champions
+656,Lina Andersson,Consumer,15,11,88354.93,4,4,4,12,Champions
+635,Karin Lindstrom,Corporate,14,8,49797.14,4,4,4,12,Champions
+620,Ingrid Lindstrom,Corporate,13,9,35265.77,4,4,4,12,Champions
+896,Karl Persson,Corporate,13,17,94315.3,4,4,4,12,Champions
+946,Anna Eriksson,Consumer,12,8,51966.61,4,4,4,12,Champions
+113,Sara Nilsson,Consumer,12,10,45990.04,4,4,4,12,Champions
+804,Karl Johansson,Consumer,12,10,53625.24,4,4,4,12,Champions
+348,Lars Jonsson,Consumer,12,10,53978.71,4,4,4,12,Champions
+117,Lina Andersson,Consumer,11,12,86849.26,4,4,4,12,Champions
+283,Ingrid Berg,Consumer,10,10,38715.13,4,4,4,12,Champions
+885,Nils Gustafsson,Consumer,10,12,62672.74,4,4,4,12,Champions
+415,Anders Gustafsson,Consumer,9,8,37717.54,4,4,4,12,Champions
+648,Emma Holm,Consumer,8,7,51967.33,4,4,4,12,Champions
+151,Johan Andersson,Consumer,8,10,63337.97,4,4,4,12,Champions
+234,Lars Berg,Consumer,8,10,67567.23,4,4,4,12,Champions
+99,Sofia Eriksson,Consumer,8,12,54709.22,4,4,4,12,Champions
+121,Magnus Pettersson,Consumer,8,14,56795.75,4,4,4,12,Champions
+871,Nils Pettersson,Consumer,6,10,47162.33,4,4,4,12,Champions
+612,Mikael Holm,Consumer,5,10,52875.63,4,4,4,12,Champions
+93,Helena Olsson,Consumer,5,12,40670.9,4,4,4,12,Champions
+857,Lars Persson,Consumer,4,8,35789.5,4,4,4,12,Champions
+519,Johan Larsson,Consumer,4,10,58607.55,4,4,4,12,Champions
+710,Karl Berg,Consumer,3,8,39237.77,4,4,4,12,Champions
+532,Anna Persson,Corporate,3,8,39617.79,4,4,4,12,Champions
+108,Johan Gustafsson,Consumer,3,13,38730.39,4,4,4,12,Champions
+682,Anders Berg,Consumer,2,7,56380.45,4,4,4,12,Champions
+298,Erik Holm,Consumer,1,9,39414.02,4,4,4,12,Champions
+824,Karl Olsson,Consumer,1,10,50231.42,4,4,4,12,Champions
+826,Johan Pettersson,Corporate,152,10,59685.61,3,4,4,11,Champions
+310,Lars Jonsson,Consumer,146,11,33510.23,3,4,4,11,Champions
+738,Johan Pettersson,Consumer,144,8,40185.31,3,4,4,11,Champions
+724,Maria Pettersson,Consumer,144,13,47180.7,3,4,4,11,Champions
+593,Erik Holm,Consumer,143,8,44487.05,3,4,4,11,Champions
+32,Ingrid Lindstrom,Consumer,143,10,37877.92,3,4,4,11,Champions
+853,Emma Jonsson,Corporate,141,9,63701.07,3,4,4,11,Champions
+647,Erik Larsson,Consumer,138,7,40791.56,3,4,4,11,Champions
+294,Anna Olsson,Corporate,135,9,74403.79,3,4,4,11,Champions
+47,Nils Eriksson,Corporate,134,7,35852.58,3,4,4,11,Champions
+335,Ingrid Karlsson,Consumer,133,8,65316.0,3,4,4,11,Champions
+788,Karl Persson,Consumer,133,13,48607.72,3,4,4,11,Champions
+778,Mikael Lindstrom,Corporate,132,9,75946.95,3,4,4,11,Champions
+206,Ingrid Larsson,Consumer,132,14,50377.92,3,4,4,11,Champions
+499,Ingrid Gustafsson,Consumer,131,11,70047.24,3,4,4,11,Champions
+688,Erik Olsson,Consumer,129,11,33823.4,3,4,4,11,Champions
+175,Sofia Berg,Consumer,127,8,35649.87,3,4,4,11,Champions
+520,Emma Larsson,Consumer,126,7,47299.61,3,4,4,11,Champions
+209,Maria Nilsson,Consumer,126,11,79038.72,3,4,4,11,Champions
+445,Karin Johansson,Consumer,124,9,68560.27,3,4,4,11,Champions
+514,Mikael Lindstrom,Consumer,123,9,38088.36,3,4,4,11,Champions
+531,Ingrid Nilsson,Consumer,122,7,37246.27,3,4,4,11,Champions
+73,Emma Lindstrom,Consumer,122,9,52453.63,3,4,4,11,Champions
+886,Peter Holm,Consumer,112,7,33872.54,3,4,4,11,Champions
+601,Karl Larsson,Corporate,112,7,65959.07,3,4,4,11,Champions
+57,Ingrid Nilsson,Corporate,107,7,52275.2,3,4,4,11,Champions
+895,Erik Lindstrom,Consumer,105,7,34614.4,3,4,4,11,Champions
+614,Anna Persson,Consumer,105,12,46607.74,3,4,4,11,Champions
+799,Anna Eriksson,Consumer,105,13,58322.92,3,4,4,11,Champions
+709,Johan Nilsson,Corporate,103,8,36044.09,3,4,4,11,Champions
+424,Karin Gustafsson,Consumer,103,12,53184.64,3,4,4,11,Champions
+140,Helena Persson,Consumer,102,8,41845.03,3,4,4,11,Champions
+632,Johan Gustafsson,Consumer,102,16,68440.35,3,4,4,11,Champions
+333,Magnus Nilsson,Consumer,99,8,74381.69,3,4,4,11,Champions
+561,Maria Gustafsson,Corporate,98,10,53230.39,3,4,4,11,Champions
+68,Johan Johansson,Corporate,97,7,70225.81,3,4,4,11,Champions
+77,Ingrid Larsson,Consumer,96,13,83016.52,3,4,4,11,Champions
+190,Lina Pettersson,Consumer,95,7,76802.02,3,4,4,11,Champions
+996,Karin Holm,Consumer,94,8,44734.77,3,4,4,11,Champions
+185,Anna Larsson,Corporate,93,7,40241.58,3,4,4,11,Champions
+396,Anders Lindstrom,Corporate,90,10,49963.28,3,4,4,11,Champions
+221,Erik Karlsson,Corporate,88,9,41033.24,3,4,4,11,Champions
+125,Lars Eriksson,Consumer,85,10,79763.3,3,4,4,11,Champions
+179,Karin Berg,Consumer,83,8,45703.78,3,4,4,11,Champions
+6,Anders Lindstrom,Consumer,82,8,45158.88,3,4,4,11,Champions
+277,Lars Gustafsson,Consumer,81,10,61864.31,3,4,4,11,Champions
+993,Karl Lindstrom,Consumer,81,13,44293.57,3,4,4,11,Champions
+957,Karl Holm,Consumer,80,12,49068.08,3,4,4,11,Champions
+493,Maria Holm,Consumer,79,13,71784.91,3,4,4,11,Champions
+547,Peter Johansson,Consumer,78,10,36555.24,3,4,4,11,Champions
+452,Lars Berg,Consumer,76,15,66767.53,3,4,4,11,Champions
+736,Maria Berg,Consumer,74,9,45124.98,3,4,4,11,Champions
+579,Karl Lindstrom,Corporate,73,8,35949.75,3,4,4,11,Champions
+51,Magnus Andersson,Consumer,73,11,38285.11,3,4,4,11,Champions
+254,Lars Olsson,Corporate,72,9,38776.05,3,4,4,11,Champions
+752,Helena Larsson,Corporate,71,16,99279.27,3,4,4,11,Champions
+33,Sara Persson,Corporate,70,7,46347.12,3,4,4,11,Champions
+809,Sara Holm,Consumer,70,12,49434.68,3,4,4,11,Champions
+397,Mikael Jonsson,Consumer,69,9,68714.53,3,4,4,11,Champions
+479,Peter Larsson,Consumer,69,12,41871.17,3,4,4,11,Champions
+997,Anna Eriksson,Consumer,66,9,48119.36,3,4,4,11,Champions
+120,Anna Larsson,Corporate,66,11,60363.11,3,4,4,11,Champions
+801,Anders Pettersson,Consumer,64,9,38912.07,3,4,4,11,Champions
+581,Helena Berg,Consumer,64,9,44768.24,3,4,4,11,Champions
+54,Anders Pettersson,Consumer,64,11,62165.98,3,4,4,11,Champions
+676,Lina Eriksson,Corporate,63,7,35373.67,3,4,4,11,Champions
+653,Sofia Andersson,Corporate,62,8,52081.97,3,4,4,11,Champions
+274,Lina Olsson,Corporate,62,9,55182.56,3,4,4,11,Champions
+732,Helena Larsson,Consumer,61,7,53216.52,3,4,4,11,Champions
+829,Lars Jonsson,Consumer,61,8,37851.5,3,4,4,11,Champions
+836,Mikael Larsson,Consumer,61,9,36503.55,3,4,4,11,Champions
+972,Anna Nilsson,Corporate,60,7,56708.15,3,4,4,11,Champions
+618,Helena Olsson,Corporate,60,9,51339.62,3,4,4,11,Champions
+314,Maria Lindstrom,Corporate,58,5,40690.19,4,3,4,11,Champions
+96,Magnus Svensson,Corporate,56,6,38564.57,4,3,4,11,Champions
+751,Magnus Berg,Corporate,51,5,40086.94,4,3,4,11,Champions
+642,Erik Eriksson,Consumer,51,6,40285.29,4,3,4,11,Champions
+782,Nils Olsson,Corporate,51,8,22304.03,4,4,3,11,Champions
+951,Ingrid Svensson,Corporate,51,8,30365.35,4,4,3,11,Champions
+267,Magnus Andersson,Corporate,49,6,35136.9,4,3,4,11,Champions
+201,Mikael Holm,Corporate,49,6,54712.2,4,3,4,11,Champions
+533,Maria Lindstrom,Consumer,48,12,29685.93,4,4,3,11,Champions
+730,Mikael Berg,Consumer,47,8,31982.42,4,4,3,11,Champions
+401,Nils Nilsson,Corporate,45,6,57546.64,4,3,4,11,Champions
+803,Lars Jonsson,Consumer,44,5,42248.72,4,3,4,11,Champions
+477,Lars Eriksson,Corporate,42,7,32222.07,4,4,3,11,Champions
+222,Erik Karlsson,Consumer,37,9,30221.98,4,4,3,11,Champions
+947,Anders Holm,Corporate,34,5,42496.87,4,3,4,11,Champions
+226,Helena Berg,Corporate,32,6,37917.12,4,3,4,11,Champions
+393,Emma Holm,Consumer,30,6,62349.42,4,3,4,11,Champions
+892,Helena Jonsson,Consumer,30,10,31566.55,4,4,3,11,Champions
+183,Lina Nilsson,Corporate,25,6,54589.25,4,3,4,11,Champions
+143,Sofia Andersson,Corporate,24,6,46737.92,4,3,4,11,Champions
+67,Johan Svensson,Corporate,24,9,28728.27,4,4,3,11,Champions
+344,Karl Berg,Consumer,23,8,30156.0,4,4,3,11,Champions
+88,Peter Persson,Consumer,21,10,30427.27,4,4,3,11,Champions
+325,Sara Larsson,Consumer,20,11,29534.83,4,4,3,11,Champions
+737,Karl Olsson,Consumer,18,8,28590.32,4,4,3,11,Champions
+787,Ingrid Eriksson,Consumer,16,9,24607.95,4,4,3,11,Champions
+650,Erik Olsson,Consumer,15,8,30717.21,4,4,3,11,Champions
+850,Erik Holm,Corporate,13,6,37155.37,4,3,4,11,Champions
+282,Johan Karlsson,Corporate,10,10,25616.27,4,4,3,11,Champions
+821,Johan Pettersson,Consumer,9,10,23257.01,4,4,3,11,Champions
+248,Peter Olsson,Consumer,5,7,31958.65,4,4,3,11,Champions
+43,Mikael Persson,Consumer,2,12,26918.36,4,4,3,11,Champions
+984,Karl Svensson,Corporate,317,9,44350.85,2,4,4,10,Potential Loyalists
+365,Anna Johansson,Consumer,289,7,34204.84,2,4,4,10,Potential Loyalists
+958,Johan Jonsson,Consumer,284,9,36796.17,2,4,4,10,Potential Loyalists
+399,Magnus Larsson,Corporate,269,8,39606.24,2,4,4,10,Potential Loyalists
+919,Nils Eriksson,Corporate,269,8,45730.46,2,4,4,10,Potential Loyalists
+470,Nils Pettersson,Corporate,263,11,63490.96,2,4,4,10,Potential Loyalists
+450,Emma Jonsson,Consumer,254,8,41382.02,2,4,4,10,Potential Loyalists
+917,Nils Berg,Consumer,254,9,38227.24,2,4,4,10,Potential Loyalists
+243,Johan Jonsson,Consumer,253,8,54210.95,2,4,4,10,Potential Loyalists
+979,Sofia Svensson,Consumer,247,8,49843.88,2,4,4,10,Potential Loyalists
+132,Ingrid Svensson,Corporate,240,8,48575.85,2,4,4,10,Potential Loyalists
+218,Ingrid Nilsson,Consumer,223,8,70681.21,2,4,4,10,Potential Loyalists
+899,Nils Berg,Consumer,215,13,55579.18,2,4,4,10,Potential Loyalists
+65,Johan Pettersson,Consumer,212,9,36171.46,2,4,4,10,Potential Loyalists
+893,Anders Nilsson,Consumer,212,10,64967.82,2,4,4,10,Potential Loyalists
+930,Helena Svensson,Consumer,210,10,76325.31,2,4,4,10,Potential Loyalists
+690,Erik Berg,Consumer,205,7,35095.03,2,4,4,10,Potential Loyalists
+681,Magnus Holm,Consumer,200,8,33698.07,2,4,4,10,Potential Loyalists
+955,Anna Gustafsson,Corporate,198,7,40676.21,2,4,4,10,Potential Loyalists
+609,Ingrid Jonsson,Consumer,196,7,46178.6,2,4,4,10,Potential Loyalists
+704,Karl Pettersson,Consumer,193,8,35568.11,2,4,4,10,Potential Loyalists
+363,Johan Andersson,Corporate,189,9,39483.02,2,4,4,10,Potential Loyalists
+494,Peter Jonsson,Corporate,187,7,39915.24,2,4,4,10,Potential Loyalists
+403,Maria Persson,Consumer,186,11,43786.74,2,4,4,10,Potential Loyalists
+387,Magnus Nilsson,Consumer,181,9,48560.73,2,4,4,10,Potential Loyalists
+743,Maria Olsson,Corporate,180,7,37691.2,2,4,4,10,Potential Loyalists
+468,Emma Holm,Consumer,180,8,33212.07,2,4,4,10,Potential Loyalists
+792,Ingrid Svensson,Consumer,179,7,42250.93,2,4,4,10,Potential Loyalists
+560,Peter Berg,Consumer,170,10,50134.9,2,4,4,10,Potential Loyalists
+883,Lars Svensson,Corporate,169,7,34410.11,2,4,4,10,Potential Loyalists
+639,Karl Holm,Consumer,164,7,47671.6,2,4,4,10,Potential Loyalists
+721,Nils Johansson,Consumer,163,9,42187.57,2,4,4,10,Potential Loyalists
+992,Lina Andersson,Corporate,157,8,48381.13,2,4,4,10,Potential Loyalists
+655,Helena Nilsson,Consumer,157,10,61849.44,2,4,4,10,Potential Loyalists
+448,Sofia Persson,Home Office,147,5,39182.86,3,3,4,10,Champions
+931,Sara Olsson,Consumer,144,9,22634.65,3,4,3,10,Champions
+847,Erik Nilsson,Consumer,141,8,26517.21,3,4,3,10,Champions
+293,Sofia Berg,Corporate,138,10,32693.93,3,4,3,10,Champions
+64,Karin Berg,Consumer,112,6,45469.95,3,3,4,10,Champions
+971,Magnus Pettersson,Consumer,108,8,28467.58,3,4,3,10,Champions
+10,Lars Johansson,Consumer,107,6,44271.99,3,3,4,10,Champions
+542,Helena Larsson,Consumer,107,7,32528.77,3,4,3,10,Champions
+90,Sofia Pettersson,Consumer,103,5,47372.9,3,3,4,10,Champions
+220,Johan Svensson,Consumer,100,9,28060.56,3,4,3,10,Champions
+474,Erik Pettersson,Corporate,99,8,23700.39,3,4,3,10,Champions
+602,Anders Karlsson,Consumer,91,10,32304.43,3,4,3,10,Champions
+584,Helena Larsson,Consumer,78,6,37967.18,3,3,4,10,Champions
+427,Johan Svensson,Consumer,75,9,27034.26,3,4,3,10,Champions
+497,Lars Persson,Corporate,73,6,53256.53,3,3,4,10,Champions
+9,Lina Berg,Home Office,70,5,42487.42,3,3,4,10,Champions
+517,Nils Gustafsson,Corporate,68,8,33134.45,3,4,3,10,Champions
+873,Lars Gustafsson,Home Office,63,5,50543.01,3,3,4,10,Champions
+313,Anders Eriksson,Consumer,63,6,39113.91,3,3,4,10,Champions
+395,Ingrid Svensson,Consumer,60,8,32779.16,3,4,3,10,Champions
+613,Peter Lindstrom,Consumer,55,5,26667.79,4,3,3,10,Champions
+897,Magnus Eriksson,Consumer,52,7,24530.48,4,3,3,10,Champions
+625,Ingrid Berg,Consumer,50,6,23459.08,4,3,3,10,Champions
+71,Emma Lindstrom,Corporate,49,5,23501.65,4,3,3,10,Champions
+118,Nils Jonsson,Consumer,48,5,23955.11,4,3,3,10,Champions
+158,Helena Larsson,Corporate,39,5,31253.22,4,3,3,10,Champions
+827,Sara Lindstrom,Corporate,38,5,21998.37,4,3,3,10,Champions
+78,Mikael Johansson,Home Office,37,5,22338.24,4,3,3,10,Champions
+268,Anna Larsson,Consumer,37,6,24707.99,4,3,3,10,Champions
+308,Karl Karlsson,Corporate,37,6,26521.17,4,3,3,10,Champions
+357,Anders Gustafsson,Consumer,36,5,31964.59,4,3,3,10,Champions
+315,Peter Holm,Corporate,34,5,22695.77,4,3,3,10,Champions
+418,Nils Persson,Corporate,34,6,25739.8,4,3,3,10,Champions
+745,Helena Holm,Consumer,33,6,29217.11,4,3,3,10,Champions
+765,Karin Johansson,Home Office,32,6,27945.36,4,3,3,10,Champions
+675,Helena Holm,Corporate,31,6,30534.7,4,3,3,10,Champions
+213,Peter Persson,Corporate,30,5,28509.88,4,3,3,10,Champions
+251,Anders Eriksson,Consumer,30,7,29626.95,4,3,3,10,Champions
+488,Maria Karlsson,Consumer,27,6,22763.56,4,3,3,10,Champions
+654,Anna Larsson,Corporate,22,6,21536.13,4,3,3,10,Champions
+784,Ingrid Jonsson,Consumer,21,7,31214.06,4,3,3,10,Champions
+515,Emma Larsson,Consumer,20,6,25617.11,4,3,3,10,Champions
+270,Anders Larsson,Corporate,19,6,21270.65,4,3,3,10,Champions
+865,Ingrid Olsson,Corporate,16,6,21219.43,4,3,3,10,Champions
+304,Karin Karlsson,Home Office,16,7,30623.29,4,3,3,10,Champions
+31,Helena Svensson,Corporate,15,7,26526.03,4,3,3,10,Champions
+691,Emma Gustafsson,Consumer,15,7,29850.02,4,3,3,10,Champions
+605,Mikael Berg,Consumer,15,8,18254.08,4,4,2,10,Loyal Customers
+178,Peter Andersson,Corporate,13,5,22220.49,4,3,3,10,Champions
+300,Lina Nilsson,Consumer,12,7,24213.1,4,3,3,10,Champions
+202,Peter Andersson,Consumer,12,7,30625.26,4,3,3,10,Champions
+323,Peter Johansson,Consumer,12,11,17648.14,4,4,2,10,Loyal Customers
+345,Anna Pettersson,Corporate,11,7,22978.77,4,3,3,10,Champions
+950,Nils Pettersson,Corporate,10,8,18742.63,4,4,2,10,Loyal Customers
+617,Johan Johansson,Home Office,9,5,21638.24,4,3,3,10,Champions
+848,Magnus Johansson,Consumer,9,8,20381.57,4,4,2,10,Loyal Customers
+569,Lars Johansson,Consumer,8,7,25204.21,4,3,3,10,Champions
+534,Emma Gustafsson,Consumer,5,5,27883.0,4,3,3,10,Champions
+369,Lina Persson,Corporate,5,9,20555.19,4,4,2,10,Loyal Customers
+603,Emma Persson,Corporate,4,7,23864.27,4,3,3,10,Champions
+153,Mikael Svensson,Corporate,3,6,23784.45,4,3,3,10,Champions
+815,Ingrid Andersson,Consumer,2,6,31853.25,4,3,3,10,Champions
+903,Helena Gustafsson,Corporate,0,6,28914.32,4,3,3,10,Champions
+205,Sara Andersson,Consumer,461,10,44470.4,1,4,4,9,At Risk
+405,Lina Larsson,Consumer,449,11,56314.72,1,4,4,9,At Risk
+432,Nils Karlsson,Corporate,417,7,35685.41,1,4,4,9,At Risk
+636,Ingrid Jonsson,Corporate,383,7,34565.7,1,4,4,9,At Risk
+776,Ingrid Eriksson,Consumer,356,9,51017.6,1,4,4,9,At Risk
+860,Johan Eriksson,Consumer,350,10,64793.78,1,4,4,9,At Risk
+952,Lina Nilsson,Consumer,347,7,42570.48,1,4,4,9,At Risk
+644,Nils Persson,Consumer,342,7,40557.51,1,4,4,9,At Risk
+574,Karin Jonsson,Consumer,340,9,38030.69,1,4,4,9,At Risk
+583,Magnus Johansson,Consumer,334,7,49964.61,1,4,4,9,At Risk
+697,Anders Karlsson,Consumer,324,6,41908.19,2,3,4,9,Potential Loyalists
+756,Erik Andersson,Corporate,310,9,27512.88,2,4,3,9,Potential Loyalists
+443,Mikael Larsson,Corporate,307,6,38639.93,2,3,4,9,Potential Loyalists
+920,Emma Karlsson,Consumer,262,6,34669.23,2,3,4,9,Potential Loyalists
+989,Sofia Nilsson,Consumer,252,8,29571.28,2,4,3,9,Potential Loyalists
+770,Karin Gustafsson,Consumer,247,6,35293.43,2,3,4,9,Potential Loyalists
+859,Helena Lindstrom,Corporate,239,8,30225.09,2,4,3,9,Potential Loyalists
+828,Lars Berg,Consumer,237,8,32479.33,2,4,3,9,Potential Loyalists
+349,Helena Persson,Corporate,228,5,48260.5,2,3,4,9,Potential Loyalists
+556,Maria Andersson,Corporate,224,8,28314.1,2,4,3,9,Potential Loyalists
+103,Anna Nilsson,Corporate,215,6,39801.68,2,3,4,9,Potential Loyalists
+622,Mikael Karlsson,Corporate,213,6,46330.98,2,3,4,9,Potential Loyalists
+378,Ingrid Larsson,Corporate,207,6,46701.08,2,3,4,9,Potential Loyalists
+171,Mikael Lindstrom,Corporate,200,9,26616.1,2,4,3,9,Potential Loyalists
+60,Ingrid Eriksson,Consumer,196,6,42544.16,2,3,4,9,Potential Loyalists
+991,Mikael Larsson,Consumer,193,8,27119.0,2,4,3,9,Potential Loyalists
+501,Karl Lindstrom,Consumer,182,8,31041.94,2,4,3,9,Potential Loyalists
+42,Anders Svensson,Consumer,175,9,28695.65,2,4,3,9,Potential Loyalists
+482,Karl Berg,Consumer,174,5,43066.83,2,3,4,9,Potential Loyalists
+796,Sofia Johansson,Corporate,165,6,39143.13,2,3,4,9,Potential Loyalists
+867,Sara Svensson,Corporate,165,8,23975.14,2,4,3,9,Potential Loyalists
+340,Johan Eriksson,Consumer,163,6,47032.22,2,3,4,9,Potential Loyalists
+638,Erik Jonsson,Corporate,154,5,36818.78,2,3,4,9,Potential Loyalists
+273,Magnus Svensson,Consumer,154,9,25881.42,2,4,3,9,Potential Loyalists
+875,Helena Persson,Consumer,154,9,30485.1,2,4,3,9,Potential Loyalists
+831,Johan Larsson,Consumer,149,6,33116.0,3,3,3,9,Champions
+48,Ingrid Pettersson,Consumer,148,7,28004.96,3,3,3,9,Champions
+714,Karin Persson,Consumer,146,7,21086.04,3,3,3,9,Champions
+110,Emma Johansson,Corporate,142,7,22393.99,3,3,3,9,Champions
+20,Anna Berg,Consumer,138,5,24558.71,3,3,3,9,Champions
+763,Maria Eriksson,Consumer,135,5,29319.53,3,3,3,9,Champions
+854,Lars Nilsson,Corporate,134,7,28028.32,3,3,3,9,Champions
+1000,Karin Eriksson,Consumer,134,7,31079.44,3,3,3,9,Champions
+862,Magnus Andersson,Consumer,132,5,30434.69,3,3,3,9,Champions
+934,Erik Lindstrom,Corporate,131,5,29284.49,3,3,3,9,Champions
+843,Lars Svensson,Corporate,130,5,30816.94,3,3,3,9,Champions
+936,Sofia Karlsson,Corporate,129,7,27699.17,3,3,3,9,Champions
+15,Anna Nilsson,Corporate,127,6,32700.82,3,3,3,9,Champions
+149,Lars Pettersson,Corporate,125,7,26430.56,3,3,3,9,Champions
+109,Erik Andersson,Corporate,124,5,27864.14,3,3,3,9,Champions
+208,Johan Johansson,Corporate,123,6,24028.01,3,3,3,9,Champions
+469,Nils Holm,Corporate,121,5,26651.46,3,3,3,9,Champions
+876,Anna Lindstrom,Home Office,115,5,28508.7,3,3,3,9,Champions
+29,Anna Nilsson,Consumer,115,6,25940.67,3,3,3,9,Champions
+350,Karl Jonsson,Corporate,114,6,28844.29,3,3,3,9,Champions
+856,Maria Karlsson,Home Office,113,5,26212.47,3,3,3,9,Champions
+913,Erik Olsson,Corporate,110,7,27181.4,3,3,3,9,Champions
+34,Sofia Andersson,Consumer,108,6,32319.89,3,3,3,9,Champions
+793,Anders Pettersson,Corporate,106,8,15017.05,3,4,2,9,Loyal Customers
+974,Mikael Johansson,Consumer,103,5,23872.45,3,3,3,9,Champions
+82,Karin Andersson,Corporate,101,6,24113.16,3,3,3,9,Champions
+112,Mikael Berg,Corporate,98,5,29125.79,3,3,3,9,Champions
+837,Nils Persson,Consumer,98,6,22974.58,3,3,3,9,Champions
+868,Sara Lindstrom,Corporate,98,7,29723.86,3,3,3,9,Champions
+760,Sara Jonsson,Consumer,97,5,21544.15,3,3,3,9,Champions
+485,Helena Karlsson,Consumer,96,7,28524.38,3,3,3,9,Champions
+417,Lina Olsson,Consumer,95,5,25924.59,3,3,3,9,Champions
+953,Sofia Pettersson,Corporate,93,4,33316.66,3,2,4,9,Loyal Customers
+19,Nils Larsson,Consumer,91,5,25879.34,3,3,3,9,Champions
+840,Lars Svensson,Corporate,87,6,27015.32,3,3,3,9,Champions
+191,Sara Gustafsson,Home Office,80,5,28081.25,3,3,3,9,Champions
+906,Maria Jonsson,Consumer,73,6,30106.9,3,3,3,9,Champions
+4,Ingrid Olsson,Corporate,71,5,25422.74,3,3,3,9,Champions
+768,Helena Holm,Consumer,71,6,26272.48,3,3,3,9,Champions
+722,Erik Gustafsson,Consumer,71,7,23699.98,3,3,3,9,Champions
+545,Mikael Larsson,Corporate,69,8,13830.33,3,4,2,9,Loyal Customers
+678,Lars Nilsson,Consumer,66,5,24820.75,3,3,3,9,Champions
+377,Helena Svensson,Corporate,65,6,25082.15,3,3,3,9,Champions
+527,Lars Gustafsson,Consumer,61,5,22606.61,3,3,3,9,Champions
+212,Karin Eriksson,Home Office,58,6,13836.46,4,3,2,9,Loyal Customers
+487,Sofia Jonsson,Corporate,56,5,19498.6,4,3,2,9,Loyal Customers
+523,Lina Karlsson,Corporate,54,5,18275.99,4,3,2,9,Loyal Customers
+215,Mikael Nilsson,Corporate,53,5,17403.39,4,3,2,9,Loyal Customers
+170,Anders Holm,Home Office,52,5,18757.72,4,3,2,9,Loyal Customers
+366,Magnus Persson,Home Office,48,3,25363.54,4,2,3,9,Loyal Customers
+263,Lars Karlsson,Corporate,47,4,24385.43,4,2,3,9,Loyal Customers
+719,Magnus Gustafsson,Corporate,45,6,13604.8,4,3,2,9,Loyal Customers
+361,Anna Gustafsson,Consumer,45,6,16341.27,4,3,2,9,Loyal Customers
+223,Magnus Andersson,Corporate,45,7,20387.64,4,3,2,9,Loyal Customers
+973,Anna Gustafsson,Corporate,42,4,26266.17,4,2,3,9,Loyal Customers
+355,Emma Persson,Corporate,41,6,20084.41,4,3,2,9,Loyal Customers
+322,Magnus Lindstrom,Consumer,38,7,20629.89,4,3,2,9,Loyal Customers
+324,Sara Olsson,Consumer,36,4,21090.91,4,2,3,9,Loyal Customers
+537,Karin Holm,Corporate,33,4,31448.34,4,2,3,9,Loyal Customers
+657,Helena Persson,Corporate,32,5,20136.97,4,3,2,9,Loyal Customers
+825,Sofia Jonsson,Corporate,29,4,21360.08,4,2,3,9,Loyal Customers
+24,Lina Olsson,Corporate,25,4,21373.32,4,2,3,9,Loyal Customers
+783,Mikael Nilsson,Corporate,24,5,20856.64,4,3,2,9,Loyal Customers
+11,Sofia Berg,Corporate,23,6,19613.26,4,3,2,9,Loyal Customers
+948,Sofia Olsson,Consumer,21,4,23324.83,4,2,3,9,Loyal Customers
+877,Anna Larsson,Home Office,20,3,24455.2,4,2,3,9,Loyal Customers
+478,Karl Larsson,Consumer,19,4,26301.16,4,2,3,9,Loyal Customers
+619,Mikael Olsson,Corporate,16,5,17104.86,4,3,2,9,Loyal Customers
+902,Mikael Karlsson,Corporate,14,4,22775.25,4,2,3,9,Loyal Customers
+504,Erik Persson,Corporate,12,5,18481.64,4,3,2,9,Loyal Customers
+279,Ingrid Olsson,Corporate,12,7,16800.83,4,3,2,9,Loyal Customers
+250,Lina Johansson,Corporate,11,6,15602.72,4,3,2,9,Loyal Customers
+359,Ingrid Johansson,Corporate,8,5,17087.8,4,3,2,9,Loyal Customers
+687,Emma Berg,Home Office,5,4,25170.11,4,2,3,9,Loyal Customers
+192,Mikael Persson,Consumer,4,6,20460.97,4,3,2,9,Loyal Customers
+135,Anders Jonsson,Corporate,2,6,18069.1,4,3,2,9,Loyal Customers
+219,Johan Lindstrom,Consumer,2,7,17470.22,4,3,2,9,Loyal Customers
+692,Mikael Olsson,Corporate,1,5,17055.64,4,3,2,9,Loyal Customers
+13,Lars Gustafsson,Consumer,1,6,19705.95,4,3,2,9,Loyal Customers
+306,Helena Johansson,Corporate,1,6,20299.91,4,3,2,9,Loyal Customers
+937,Mikael Andersson,Home Office,0,3,23758.02,4,2,3,9,Loyal Customers
+86,Nils Svensson,Corporate,683,5,35599.25,1,3,4,8,At Risk
+610,Maria Lindstrom,Consumer,491,8,28482.29,1,4,3,8,At Risk
+242,Sara Johansson,Consumer,480,5,36611.89,1,3,4,8,At Risk
+388,Karin Larsson,Consumer,440,5,37627.68,1,3,4,8,At Risk
+492,Sofia Larsson,Corporate,439,6,35494.66,1,3,4,8,At Risk
+261,Magnus Nilsson,Corporate,410,8,28190.96,1,4,3,8,At Risk
+878,Lars Eriksson,Corporate,395,6,43527.27,1,3,4,8,At Risk
+524,Anna Berg,Consumer,381,5,34410.78,1,3,4,8,At Risk
+45,Sofia Karlsson,Corporate,310,4,37018.48,2,2,4,8,Potential Loyalists
+129,Sofia Jonsson,Corporate,307,4,35985.36,2,2,4,8,Potential Loyalists
+750,Ingrid Holm,Consumer,304,6,25838.82,2,3,3,8,Potential Loyalists
+312,Magnus Olsson,Corporate,289,7,31085.0,2,3,3,8,Potential Loyalists
+505,Maria Berg,Corporate,280,6,28721.12,2,3,3,8,Potential Loyalists
+818,Emma Pettersson,Consumer,269,4,42732.62,2,2,4,8,Potential Loyalists
+659,Emma Persson,Corporate,268,7,23019.5,2,3,3,8,Potential Loyalists
+111,Peter Larsson,Corporate,267,6,23713.14,2,3,3,8,Potential Loyalists
+887,Mikael Andersson,Home Office,265,5,31104.56,2,3,3,8,Potential Loyalists
+416,Lars Svensson,Consumer,265,6,30690.9,2,3,3,8,Potential Loyalists
+265,Johan Persson,Corporate,262,3,39370.55,2,2,4,8,Potential Loyalists
+588,Sofia Lindstrom,Consumer,261,7,28888.61,2,3,3,8,Potential Loyalists
+661,Maria Andersson,Corporate,251,5,27679.61,2,3,3,8,Potential Loyalists
+926,Erik Johansson,Corporate,250,5,32753.9,2,3,3,8,Potential Loyalists
+453,Johan Berg,Consumer,247,5,25894.61,2,3,3,8,Potential Loyalists
+795,Erik Andersson,Corporate,235,5,27288.99,2,3,3,8,Potential Loyalists
+1,Mikael Nilsson,Consumer,233,6,21909.81,2,3,3,8,Potential Loyalists
+115,Johan Persson,Consumer,225,7,25683.23,2,3,3,8,Potential Loyalists
+425,Maria Gustafsson,Corporate,224,7,28107.98,2,3,3,8,Potential Loyalists
+863,Anders Jonsson,Corporate,223,6,22439.7,2,3,3,8,Potential Loyalists
+37,Sofia Eriksson,Corporate,221,7,30703.74,2,3,3,8,Potential Loyalists
+124,Peter Olsson,Corporate,218,6,22796.07,2,3,3,8,Potential Loyalists
+46,Nils Holm,Consumer,215,7,30315.65,2,3,3,8,Potential Loyalists
+708,Nils Svensson,Corporate,212,5,27269.73,2,3,3,8,Potential Loyalists
+460,Anders Gustafsson,Corporate,212,7,26272.0,2,3,3,8,Potential Loyalists
+932,Erik Svensson,Corporate,205,6,25995.12,2,3,3,8,Potential Loyalists
+433,Lina Berg,Consumer,201,7,29124.31,2,3,3,8,Potential Loyalists
+938,Lina Pettersson,Corporate,195,8,20898.89,2,4,2,8,Potential Loyalists
+256,Nils Jonsson,Corporate,194,5,25183.63,2,3,3,8,Potential Loyalists
+352,Maria Eriksson,Consumer,181,6,28000.66,2,3,3,8,Potential Loyalists
+634,Maria Larsson,Corporate,177,6,22145.7,2,3,3,8,Potential Loyalists
+781,Sofia Svensson,Corporate,175,6,24938.16,2,3,3,8,Potential Loyalists
+689,Sofia Pettersson,Corporate,173,6,22160.69,2,3,3,8,Potential Loyalists
+196,Sofia Gustafsson,Consumer,172,4,42460.47,2,2,4,8,Potential Loyalists
+232,Nils Olsson,Corporate,162,7,30599.12,2,3,3,8,Potential Loyalists
+351,Magnus Svensson,Corporate,161,7,21795.2,2,3,3,8,Potential Loyalists
+944,Anders Larsson,Corporate,158,5,23925.88,2,3,3,8,Potential Loyalists
+705,Lina Olsson,Corporate,154,5,30943.07,2,3,3,8,Potential Loyalists
+905,Nils Eriksson,Consumer,153,5,22261.98,2,3,3,8,Potential Loyalists
+131,Nils Jonsson,Corporate,153,6,25417.67,2,3,3,8,Potential Loyalists
+817,Emma Nilsson,Corporate,152,4,27665.41,3,2,3,8,Loyal Customers
+595,Lina Andersson,Home Office,151,6,12419.85,3,3,2,8,Loyal Customers
+63,Mikael Svensson,Corporate,151,6,17916.21,3,3,2,8,Loyal Customers
+434,Ingrid Olsson,Home Office,145,3,29843.1,3,2,3,8,Loyal Customers
+580,Lars Persson,Home Office,143,5,17074.97,3,3,2,8,Loyal Customers
+637,Nils Eriksson,Corporate,137,5,16215.0,3,3,2,8,Loyal Customers
+156,Anna Lindstrom,Corporate,135,5,20324.94,3,3,2,8,Loyal Customers
+491,Karl Karlsson,Corporate,134,4,25593.85,3,2,3,8,Loyal Customers
+949,Peter Jonsson,Home Office,127,4,24342.53,3,2,3,8,Loyal Customers
+872,Karin Andersson,Corporate,120,3,31439.77,3,2,3,8,Loyal Customers
+203,Sara Andersson,Consumer,116,6,18860.15,3,3,2,8,Loyal Customers
+553,Lars Karlsson,Consumer,110,6,11790.92,3,3,2,8,Loyal Customers
+554,Erik Jonsson,Consumer,108,7,18248.37,3,3,2,8,Loyal Customers
+802,Anders Svensson,Home Office,104,4,28163.78,3,2,3,8,Loyal Customers
+521,Johan Gustafsson,Corporate,104,5,19903.16,3,3,2,8,Loyal Customers
+606,Anna Nilsson,Consumer,99,7,19096.46,3,3,2,8,Loyal Customers
+600,Johan Nilsson,Corporate,98,5,16938.78,3,3,2,8,Loyal Customers
+945,Peter Jonsson,Corporate,96,5,17563.91,3,3,2,8,Loyal Customers
+910,Maria Jonsson,Consumer,93,6,19879.58,3,3,2,8,Loyal Customers
+785,Peter Karlsson,Consumer,89,6,14257.21,3,3,2,8,Loyal Customers
+410,Emma Larsson,Corporate,88,7,13923.11,3,3,2,8,Loyal Customers
+258,Sara Andersson,Consumer,83,4,27213.76,3,2,3,8,Loyal Customers
+604,Ingrid Larsson,Corporate,81,5,15338.78,3,3,2,8,Loyal Customers
+336,Nils Jonsson,Home Office,80,3,32993.0,3,2,3,8,Loyal Customers
+74,Helena Nilsson,Corporate,80,4,22581.18,3,2,3,8,Loyal Customers
+529,Helena Svensson,Consumer,80,6,19471.31,3,3,2,8,Loyal Customers
+244,Magnus Nilsson,Corporate,70,4,22770.5,3,2,3,8,Loyal Customers
+901,Anders Olsson,Consumer,64,6,18122.0,3,3,2,8,Loyal Customers
+573,Ingrid Larsson,Home Office,63,4,29112.7,3,2,3,8,Loyal Customers
+541,Magnus Jonsson,Home Office,62,4,23488.83,3,2,3,8,Loyal Customers
+820,Maria Nilsson,Corporate,57,3,20981.19,4,2,2,8,Loyal Customers
+771,Karl Eriksson,Consumer,49,5,12871.38,4,2,2,8,Loyal Customers
+769,Maria Olsson,Home Office,45,3,18005.15,4,2,2,8,Loyal Customers
+662,Sofia Svensson,Corporate,43,3,11327.23,4,2,2,8,Loyal Customers
+851,Peter Gustafsson,Corporate,38,4,17289.28,4,2,2,8,Loyal Customers
+794,Anders Lindstrom,Home Office,37,4,15015.97,4,2,2,8,Loyal Customers
+457,Erik Svensson,Home Office,37,5,12341.41,4,2,2,8,Loyal Customers
+182,Helena Berg,Consumer,34,7,10543.0,4,3,1,8,Loyal Customers
+525,Anders Berg,Home Office,30,4,15381.25,4,2,2,8,Loyal Customers
+981,Sara Pettersson,Home Office,25,3,13632.45,4,2,2,8,Loyal Customers
+116,Mikael Lindstrom,Consumer,23,4,10953.74,4,2,2,8,Loyal Customers
+624,Emma Andersson,Home Office,20,3,13220.57,4,2,2,8,Loyal Customers
+17,Helena Olsson,Corporate,20,4,20999.16,4,2,2,8,Loyal Customers
+990,Maria Johansson,Corporate,19,4,13834.15,4,2,2,8,Loyal Customers
+538,Sofia Karlsson,Corporate,17,7,5210.39,4,3,1,8,Loyal Customers
+861,Ingrid Olsson,Consumer,16,5,14109.84,4,2,2,8,Loyal Customers
+55,Johan Pettersson,Corporate,10,3,13274.04,4,2,2,8,Loyal Customers
+645,Nils Larsson,Corporate,8,3,12452.84,4,2,2,8,Loyal Customers
+211,Johan Holm,Home Office,8,4,16088.76,4,2,2,8,Loyal Customers
+70,Ingrid Holm,Home Office,6,4,20756.21,4,2,2,8,Loyal Customers
+126,Nils Larsson,Corporate,5,4,21026.47,4,2,2,8,Loyal Customers
+706,Peter Berg,Corporate,5,5,11005.15,4,2,2,8,Loyal Customers
+200,Ingrid Holm,Home Office,1,4,15727.92,4,2,2,8,Loyal Customers
+392,Karin Holm,Consumer,0,4,17509.16,4,2,2,8,Loyal Customers
+611,Sofia Karlsson,Corporate,676,6,32887.99,1,3,3,7,At Risk
+217,Karl Nilsson,Home Office,558,6,21600.57,1,3,3,7,At Risk
+942,Maria Eriksson,Consumer,555,4,35646.23,1,2,4,7,Needs Attention
+536,Lina Eriksson,Corporate,531,5,29795.4,1,3,3,7,At Risk
+890,Ingrid Holm,Corporate,511,5,23050.65,1,3,3,7,At Risk
+839,Ingrid Gustafsson,Corporate,507,6,27669.19,1,3,3,7,At Risk
+385,Anders Nilsson,Corporate,492,7,25006.26,1,3,3,7,At Risk
+528,Mikael Nilsson,Corporate,489,7,31647.31,1,3,3,7,At Risk
+165,Lina Persson,Corporate,486,7,29939.92,1,3,3,7,At Risk
+394,Maria Holm,Corporate,462,4,33646.84,1,2,4,7,Needs Attention
+225,Magnus Eriksson,Home Office,425,6,25605.26,1,3,3,7,At Risk
+21,Lars Olsson,Home Office,418,3,33882.05,1,2,4,7,Needs Attention
+461,Nils Andersson,Corporate,407,6,24200.21,1,3,3,7,At Risk
+590,Ingrid Persson,Corporate,381,6,30212.21,1,3,3,7,At Risk
+214,Sara Svensson,Corporate,377,5,22773.88,1,3,3,7,At Risk
+995,Lars Lindstrom,Corporate,367,6,22974.88,1,3,3,7,At Risk
+91,Erik Johansson,Corporate,365,6,23207.63,1,3,3,7,At Risk
+585,Ingrid Lindstrom,Corporate,342,7,23300.43,1,3,3,7,At Risk
+339,Johan Olsson,Consumer,340,6,28692.26,1,3,3,7,At Risk
+822,Lars Holm,Corporate,334,5,31120.76,1,3,3,7,At Risk
+436,Sara Andersson,Home Office,330,3,22649.5,2,2,3,7,Potential Loyalists
+918,Sofia Larsson,Home Office,314,4,30764.33,2,2,3,7,Potential Loyalists
+276,Mikael Jonsson,Home Office,306,4,26090.92,2,2,3,7,Potential Loyalists
+591,Lina Jonsson,Consumer,298,6,13349.26,2,3,2,7,Potential Loyalists
+409,Maria Johansson,Home Office,296,4,31836.25,2,2,3,7,Potential Loyalists
+390,Anders Lindstrom,Corporate,293,7,20160.96,2,3,2,7,Potential Loyalists
+720,Johan Larsson,Corporate,281,6,15882.58,2,3,2,7,Potential Loyalists
+358,Helena Gustafsson,Home Office,279,3,30919.55,2,2,3,7,Potential Loyalists
+362,Lars Olsson,Corporate,274,3,24999.7,2,2,3,7,Potential Loyalists
+303,Lina Olsson,Home Office,273,3,21070.5,2,2,3,7,Potential Loyalists
+658,Ingrid Olsson,Corporate,272,4,29947.7,2,2,3,7,Potential Loyalists
+925,Lina Persson,Consumer,267,7,16220.36,2,3,2,7,Potential Loyalists
+882,Erik Eriksson,Corporate,251,3,23254.75,2,2,3,7,Potential Loyalists
+729,Maria Lindstrom,Corporate,238,5,19693.68,2,3,2,7,Potential Loyalists
+187,Emma Karlsson,Consumer,230,6,11467.94,2,3,2,7,Potential Loyalists
+287,Helena Holm,Corporate,227,6,10770.9,2,3,2,7,Potential Loyalists
+773,Anders Nilsson,Home Office,223,5,20303.88,2,3,2,7,Potential Loyalists
+475,Sara Svensson,Corporate,209,5,17076.61,2,3,2,7,Potential Loyalists
+137,Erik Jonsson,Consumer,206,7,17906.56,2,3,2,7,Potential Loyalists
+557,Nils Lindstrom,Home Office,194,4,28444.13,2,2,3,7,Potential Loyalists
+652,Ingrid Jonsson,Corporate,187,4,30058.43,2,2,3,7,Potential Loyalists
+142,Anna Karlsson,Home Office,175,4,26075.84,2,2,3,7,Potential Loyalists
+628,Helena Svensson,Consumer,171,7,21024.72,2,3,2,7,Potential Loyalists
+577,Emma Persson,Home Office,169,3,31857.06,2,2,3,7,Potential Loyalists
+969,Magnus Pettersson,Home Office,166,4,28372.47,2,2,3,7,Potential Loyalists
+172,Lina Jonsson,Home Office,165,3,28431.25,2,2,3,7,Potential Loyalists
+615,Nils Persson,Corporate,165,3,28910.91,2,2,3,7,Potential Loyalists
+699,Lina Eriksson,Corporate,165,5,19435.46,2,3,2,7,Potential Loyalists
+257,Nils Johansson,Consumer,164,3,22850.77,2,2,3,7,Potential Loyalists
+7,Maria Larsson,Home Office,163,3,31165.64,2,2,3,7,Potential Loyalists
+608,Mikael Berg,Consumer,160,6,14854.48,2,3,2,7,Potential Loyalists
+380,Lina Lindstrom,Home Office,158,3,25993.32,2,2,3,7,Potential Loyalists
+62,Lina Gustafsson,Home Office,157,3,25289.51,2,2,3,7,Potential Loyalists
+404,Magnus Holm,Corporate,154,6,20499.74,2,3,2,7,Potential Loyalists
+169,Helena Persson,Corporate,148,3,17017.8,3,2,2,7,Loyal Customers
+879,Anders Svensson,Home Office,148,4,14958.56,3,2,2,7,Loyal Customers
+943,Erik Nilsson,Consumer,147,3,11367.49,3,2,2,7,Loyal Customers
+924,Lars Pettersson,Corporate,140,5,13744.42,3,2,2,7,Loyal Customers
+900,Magnus Persson,Home Office,137,4,18746.47,3,2,2,7,Loyal Customers
+907,Anders Karlsson,Corporate,130,3,14314.15,3,2,2,7,Loyal Customers
+498,Magnus Holm,Corporate,129,4,16683.03,3,2,2,7,Loyal Customers
+507,Helena Andersson,Home Office,124,3,18125.47,3,2,2,7,Loyal Customers
+811,Erik Persson,Home Office,115,3,14984.76,3,2,2,7,Loyal Customers
+426,Anna Olsson,Consumer,112,3,13002.65,3,2,2,7,Loyal Customers
+467,Mikael Johansson,Home Office,111,4,12074.86,3,2,2,7,Loyal Customers
+134,Anders Larsson,Home Office,109,4,13175.82,3,2,2,7,Loyal Customers
+679,Helena Lindstrom,Corporate,106,3,18035.42,3,2,2,7,Loyal Customers
+269,Magnus Olsson,Home Office,102,4,12696.13,3,2,2,7,Loyal Customers
+166,Sofia Jonsson,Corporate,101,6,3567.5,3,3,1,7,Loyal Customers
+148,Anna Nilsson,Home Office,93,3,18530.51,3,2,2,7,Loyal Customers
+572,Lars Eriksson,Home Office,92,3,17038.89,3,2,2,7,Loyal Customers
+807,Karl Johansson,Home Office,89,2,27606.97,3,1,3,7,Recent Customers
+123,Johan Olsson,Home Office,89,4,12140.28,3,2,2,7,Loyal Customers
+162,Erik Pettersson,Corporate,87,4,12261.64,3,2,2,7,Loyal Customers
+52,Sofia Olsson,Home Office,87,4,13697.45,3,2,2,7,Loyal Customers
+970,Karl Olsson,Corporate,81,4,11340.58,3,2,2,7,Loyal Customers
+713,Lars Karlsson,Corporate,79,3,11880.97,3,2,2,7,Loyal Customers
+186,Karin Karlsson,Home Office,78,3,18761.1,3,2,2,7,Loyal Customers
+549,Emma Berg,Consumer,77,3,17282.99,3,2,2,7,Loyal Customers
+758,Peter Larsson,Consumer,76,5,10690.5,3,2,2,7,Loyal Customers
+630,Magnus Persson,Corporate,70,4,12859.41,3,2,2,7,Loyal Customers
+466,Magnus Holm,Consumer,70,5,13886.96,3,2,2,7,Loyal Customers
+400,Johan Persson,Consumer,69,5,13048.88,3,2,2,7,Loyal Customers
+864,Johan Olsson,Home Office,65,2,24416.68,3,1,3,7,Recent Customers
+810,Lars Eriksson,Corporate,65,3,12291.67,3,2,2,7,Loyal Customers
+12,Sara Karlsson,Corporate,63,4,13143.97,3,2,2,7,Loyal Customers
+964,Ingrid Karlsson,Home Office,59,3,11979.06,3,2,2,7,Loyal Customers
+144,Peter Holm,Corporate,59,4,15178.91,3,2,2,7,Loyal Customers
+195,Anna Holm,Home Office,54,2,15920.79,4,1,2,7,Recent Customers
+421,Erik Eriksson,Home Office,50,2,14348.07,4,1,2,7,Recent Customers
+290,Helena Berg,Home Office,31,2,12611.46,4,1,2,7,Recent Customers
+551,Nils Pettersson,Home Office,28,4,7735.23,4,2,1,7,Loyal Customers
+677,Johan Eriksson,Corporate,25,3,9720.9,4,2,1,7,Loyal Customers
+589,Peter Berg,Corporate,25,4,7057.49,4,2,1,7,Loyal Customers
+570,Anders Johansson,Corporate,23,4,9606.74,4,2,1,7,Loyal Customers
+666,Anna Olsson,Home Office,14,2,19782.7,4,1,2,7,Recent Customers
+210,Sara Pettersson,Home Office,12,3,9984.97,4,2,1,7,Loyal Customers
+977,Anna Berg,Corporate,7,4,9278.39,4,2,1,7,Loyal Customers
+484,Nils Karlsson,Corporate,3,4,4967.97,4,2,1,7,Loyal Customers
+568,Karin Larsson,Home Office,3,4,8542.4,4,2,1,7,Loyal Customers
+544,Ingrid Olsson,Corporate,3,4,10104.61,4,2,1,7,Loyal Customers
+594,Erik Larsson,Home Office,724,3,24278.03,1,2,3,6,Needs Attention
+299,Johan Svensson,Home Office,662,3,32183.18,1,2,3,6,Needs Attention
+672,Mikael Olsson,Corporate,639,4,26480.35,1,2,3,6,Needs Attention
+463,Anna Andersson,Corporate,637,4,26476.64,1,2,3,6,Needs Attention
+747,Magnus Lindstrom,Home Office,591,3,23952.96,1,2,3,6,Needs Attention
+988,Erik Svensson,Corporate,578,4,22210.22,1,2,3,6,Needs Attention
+39,Maria Pettersson,Corporate,553,4,27496.95,1,2,3,6,Needs Attention
+98,Peter Eriksson,Home Office,542,4,25015.61,1,2,3,6,Needs Attention
+755,Helena Persson,Consumer,529,4,21319.76,1,2,3,6,Needs Attention
+567,Erik Larsson,Consumer,511,6,18984.89,1,3,2,6,At Risk
+139,Maria Berg,Home Office,489,3,24501.27,1,2,3,6,Needs Attention
+199,Lina Larsson,Consumer,469,4,23330.0,1,2,3,6,Needs Attention
+975,Anders Pettersson,Consumer,465,6,19490.22,1,3,2,6,At Risk
+2,Ingrid Andersson,Corporate,425,3,30280.92,1,2,3,6,Needs Attention
+316,Helena Larsson,Corporate,412,5,15616.2,1,3,2,6,At Risk
+819,Ingrid Andersson,Home Office,405,3,21960.73,1,2,3,6,Needs Attention
+530,Ingrid Berg,Home Office,389,4,29244.73,1,2,3,6,Needs Attention
+374,Erik Persson,Corporate,382,5,18553.31,1,3,2,6,At Risk
+231,Peter Holm,Corporate,371,5,18748.29,1,3,2,6,At Risk
+439,Anders Berg,Corporate,356,6,10766.62,1,3,2,6,At Risk
+252,Karl Andersson,Corporate,354,4,31205.2,1,2,3,6,Needs Attention
+227,Peter Andersson,Corporate,345,3,29060.72,1,2,3,6,Needs Attention
+347,Helena Nilsson,Corporate,331,4,17864.41,2,2,2,6,Potential Loyalists
+278,Nils Karlsson,Home Office,329,3,19538.34,2,2,2,6,Potential Loyalists
+835,Sara Johansson,Corporate,317,4,13052.32,2,2,2,6,Potential Loyalists
+360,Sara Lindstrom,Corporate,304,4,18938.09,2,2,2,6,Potential Loyalists
+576,Emma Andersson,Home Office,303,3,13455.02,2,2,2,6,Potential Loyalists
+246,Anna Karlsson,Home Office,285,3,17724.02,2,2,2,6,Potential Loyalists
+292,Mikael Persson,Consumer,282,6,5059.96,2,3,1,6,Potential Loyalists
+133,Peter Eriksson,Corporate,280,4,15995.02,2,2,2,6,Potential Loyalists
+168,Johan Persson,Home Office,278,4,18699.76,2,2,2,6,Potential Loyalists
+233,Mikael Larsson,Home Office,273,4,18749.82,2,2,2,6,Potential Loyalists
+5,Emma Jonsson,Corporate,260,4,15907.71,2,2,2,6,Potential Loyalists
+327,Erik Jonsson,Corporate,259,4,11022.78,2,2,2,6,Potential Loyalists
+476,Lars Lindstrom,Corporate,256,4,12669.4,2,2,2,6,Potential Loyalists
+762,Maria Johansson,Corporate,253,3,11199.67,2,2,2,6,Potential Loyalists
+764,Nils Nilsson,Consumer,245,5,12036.47,2,2,2,6,Potential Loyalists
+627,Erik Jonsson,Corporate,241,5,11646.57,2,2,2,6,Potential Loyalists
+296,Karl Lindstrom,Consumer,239,3,13313.5,2,2,2,6,Potential Loyalists
+174,Peter Holm,Consumer,229,4,14251.91,2,2,2,6,Potential Loyalists
+3,Lars Nilsson,Home Office,227,2,22619.39,2,1,3,6,Needs Attention
+97,Magnus Olsson,Corporate,227,3,20219.6,2,2,2,6,Potential Loyalists
+774,Johan Jonsson,Consumer,219,6,9313.5,2,3,1,6,Potential Loyalists
+616,Sara Nilsson,Corporate,216,4,16223.92,2,2,2,6,Potential Loyalists
+207,Peter Holm,Corporate,215,4,20969.96,2,2,2,6,Potential Loyalists
+414,Lina Jonsson,Corporate,214,3,14072.51,2,2,2,6,Potential Loyalists
+586,Sofia Olsson,Corporate,213,4,10969.01,2,2,2,6,Potential Loyalists
+81,Magnus Holm,Home Office,211,3,15059.9,2,2,2,6,Potential Loyalists
+814,Anna Johansson,Home Office,207,3,11337.1,2,2,2,6,Potential Loyalists
+665,Peter Karlsson,Consumer,206,4,18554.41,2,2,2,6,Potential Loyalists
+582,Mikael Lindstrom,Home Office,205,3,15485.6,2,2,2,6,Potential Loyalists
+342,Ingrid Eriksson,Home Office,205,4,13721.36,2,2,2,6,Potential Loyalists
+462,Sofia Jonsson,Corporate,205,5,14042.68,2,2,2,6,Potential Loyalists
+437,Mikael Olsson,Home Office,199,4,14329.73,2,2,2,6,Potential Loyalists
+411,Anders Jonsson,Corporate,193,3,18183.17,2,2,2,6,Potential Loyalists
+490,Johan Eriksson,Home Office,190,3,14583.01,2,2,2,6,Potential Loyalists
+435,Sofia Eriksson,Corporate,189,3,20242.38,2,2,2,6,Potential Loyalists
+841,Sara Berg,Corporate,187,5,12391.34,2,2,2,6,Potential Loyalists
+423,Johan Eriksson,Home Office,186,3,11814.59,2,2,2,6,Potential Loyalists
+259,Nils Svensson,Corporate,186,6,8720.48,2,3,1,6,Potential Loyalists
+912,Karl Eriksson,Corporate,185,5,12559.87,2,2,2,6,Potential Loyalists
+328,Maria Eriksson,Home Office,184,3,18715.02,2,2,2,6,Potential Loyalists
+76,Karl Eriksson,Corporate,174,4,20095.59,2,2,2,6,Potential Loyalists
+331,Karl Pettersson,Home Office,171,3,17213.22,2,2,2,6,Potential Loyalists
+107,Karl Pettersson,Corporate,169,5,11329.56,2,2,2,6,Potential Loyalists
+346,Erik Persson,Home Office,163,5,13944.16,2,2,2,6,Potential Loyalists
+447,Johan Nilsson,Consumer,159,7,9364.59,2,3,1,6,Potential Loyalists
+180,Mikael Larsson,Home Office,151,2,13017.21,3,1,2,6,Recent Customers
+8,Peter Svensson,Corporate,146,3,10597.09,3,2,1,6,Loyal Customers
+130,Helena Persson,Consumer,145,5,9380.86,3,2,1,6,Loyal Customers
+422,Nils Berg,Consumer,144,5,9457.96,3,2,1,6,Loyal Customers
+36,Lars Holm,Corporate,142,5,9915.74,3,2,1,6,Loyal Customers
+289,Anders Lindstrom,Consumer,139,4,10403.28,3,2,1,6,Loyal Customers
+160,Nils Berg,Consumer,139,5,7806.71,3,2,1,6,Loyal Customers
+167,Lars Nilsson,Corporate,133,5,3531.88,3,2,1,6,Loyal Customers
+500,Sara Karlsson,Home Office,125,2,19726.46,3,1,2,6,Recent Customers
+228,Johan Eriksson,Home Office,118,4,6649.68,3,2,1,6,Loyal Customers
+607,Sofia Larsson,Home Office,91,2,11293.08,3,1,2,6,Recent Customers
+402,Erik Eriksson,Corporate,75,4,8890.01,3,2,1,6,Loyal Customers
+262,Maria Karlsson,Consumer,73,4,10322.39,3,2,1,6,Loyal Customers
+717,Johan Andersson,Home Office,64,2,12797.95,3,1,2,6,Recent Customers
+660,Mikael Nilsson,Home Office,63,2,14682.04,3,1,2,6,Recent Customers
+911,Helena Berg,Consumer,61,5,2188.03,3,2,1,6,Loyal Customers
+440,Anders Jonsson,Home Office,58,4,6958.01,3,2,1,6,Loyal Customers
+916,Johan Berg,Home Office,57,3,5938.37,4,1,1,6,Recent Customers
+320,Peter Johansson,Home Office,54,2,3921.88,4,1,1,6,Recent Customers
+255,Lars Berg,Home Office,50,2,3300.7,4,1,1,6,Recent Customers
+496,Mikael Pettersson,Home Office,50,3,3729.08,4,1,1,6,Recent Customers
+114,Sofia Nilsson,Home Office,48,3,6640.16,4,1,1,6,Recent Customers
+285,Anna Olsson,Home Office,45,2,5126.47,4,1,1,6,Recent Customers
+105,Ingrid Jonsson,Home Office,43,1,938.92,4,1,1,6,Recent Customers
+680,Lars Eriksson,Home Office,36,2,5488.89,4,1,1,6,Recent Customers
+963,Ingrid Larsson,Home Office,35,1,628.19,4,1,1,6,Recent Customers
+364,Johan Nilsson,Home Office,34,2,4580.33,4,1,1,6,Recent Customers
+413,Peter Gustafsson,Home Office,30,2,3741.75,4,1,1,6,Recent Customers
+464,Helena Johansson,Consumer,30,2,4402.24,4,1,1,6,Recent Customers
+136,Anders Eriksson,Corporate,29,3,5796.41,4,1,1,6,Recent Customers
+272,Emma Johansson,Home Office,27,3,9672.34,4,1,1,6,Recent Customers
+849,Mikael Holm,Home Office,24,1,1567.28,4,1,1,6,Recent Customers
+266,Lina Lindstrom,Home Office,23,2,8640.31,4,1,1,6,Recent Customers
+663,Helena Gustafsson,Corporate,9,3,8815.38,4,1,1,6,Recent Customers
+376,Anna Jonsson,Home Office,5,1,1390.31,4,1,1,6,Recent Customers
+147,Erik Olsson,Home Office,4,1,3063.33,4,1,1,6,Recent Customers
+383,Sara Lindstrom,Corporate,935,3,13584.89,1,2,2,5,Needs Attention
+967,Emma Holm,Home Office,785,3,12036.12,1,2,2,5,Needs Attention
+961,Mikael Holm,Corporate,777,2,23218.99,1,1,3,5,Needs Attention
+373,Sofia Johansson,Home Office,669,2,26175.63,1,1,3,5,Needs Attention
+956,Lars Nilsson,Corporate,651,4,11569.61,1,2,2,5,Needs Attention
+216,Anders Pettersson,Home Office,650,3,11033.21,1,2,2,5,Needs Attention
+237,Anna Eriksson,Corporate,646,5,14163.05,1,2,2,5,Needs Attention
+571,Karin Jonsson,Consumer,595,4,14516.88,1,2,2,5,Needs Attention
+44,Maria Johansson,Home Office,557,1,25293.57,1,1,3,5,Needs Attention
+894,Maria Andersson,Home Office,526,3,14466.88,1,2,2,5,Needs Attention
+419,Ingrid Karlsson,Corporate,518,4,15532.57,1,2,2,5,Needs Attention
+489,Nils Lindstrom,Corporate,503,3,19600.42,1,2,2,5,Needs Attention
+891,Anders Holm,Corporate,492,4,20586.25,1,2,2,5,Needs Attention
+483,Nils Lindstrom,Home Office,488,3,12774.94,1,2,2,5,Needs Attention
+58,Lars Holm,Corporate,484,3,18580.99,1,2,2,5,Needs Attention
+420,Ingrid Olsson,Consumer,482,6,9564.78,1,3,1,5,At Risk
+72,Karl Lindstrom,Home Office,480,3,18441.75,1,2,2,5,Needs Attention
+733,Maria Berg,Home Office,477,1,22205.45,1,1,3,5,Needs Attention
+700,Anna Gustafsson,Home Office,465,2,22171.35,1,1,3,5,Needs Attention
+188,Sofia Persson,Consumer,457,4,19389.51,1,2,2,5,Needs Attention
+772,Magnus Eriksson,Home Office,449,3,12296.61,1,2,2,5,Needs Attention
+164,Peter Lindstrom,Consumer,424,4,20395.48,1,2,2,5,Needs Attention
+641,Emma Pettersson,Home Office,408,4,17610.59,1,2,2,5,Needs Attention
+280,Karin Svensson,Consumer,405,4,20106.47,1,2,2,5,Needs Attention
+954,Mikael Gustafsson,Corporate,395,3,12344.08,1,2,2,5,Needs Attention
+888,Karl Olsson,Home Office,395,4,17439.76,1,2,2,5,Needs Attention
+596,Helena Johansson,Home Office,392,3,14702.07,1,2,2,5,Needs Attention
+940,Peter Gustafsson,Corporate,380,3,16761.04,1,2,2,5,Needs Attention
+79,Karl Olsson,Home Office,380,3,18454.59,1,2,2,5,Needs Attention
+962,Lina Svensson,Corporate,379,4,14980.15,1,2,2,5,Needs Attention
+104,Helena Johansson,Corporate,374,4,20111.67,1,2,2,5,Needs Attention
+735,Sofia Persson,Corporate,373,3,12218.91,1,2,2,5,Needs Attention
+812,Nils Lindstrom,Corporate,370,5,11736.21,1,2,2,5,Needs Attention
+643,Mikael Lindstrom,Home Office,365,3,20126.46,1,2,2,5,Needs Attention
+407,Ingrid Holm,Home Office,360,4,18072.17,1,2,2,5,Needs Attention
+512,Karin Olsson,Home Office,344,3,11330.64,1,2,2,5,Needs Attention
+797,Nils Eriksson,Home Office,334,3,11796.96,1,2,2,5,Needs Attention
+667,Johan Berg,Corporate,331,3,13048.55,1,2,2,5,Needs Attention
+301,Karin Pettersson,Corporate,331,4,17350.16,1,2,2,5,Needs Attention
+495,Karin Pettersson,Consumer,312,3,9679.25,2,2,1,5,Potential Loyalists
+889,Sofia Eriksson,Corporate,308,4,5357.53,2,2,1,5,Potential Loyalists
+980,Emma Svensson,Corporate,303,2,20420.53,2,1,2,5,Needs Attention
+412,Peter Lindstrom,Corporate,303,4,8809.93,2,2,1,5,Potential Loyalists
+683,Anna Holm,Home Office,293,4,5067.32,2,2,1,5,Potential Loyalists
+915,Peter Holm,Corporate,285,4,4070.3,2,2,1,5,Potential Loyalists
+723,Anna Olsson,Corporate,282,4,8180.27,2,2,1,5,Potential Loyalists
+503,Sara Olsson,Home Office,281,2,12195.59,2,1,2,5,Needs Attention
+69,Anders Pettersson,Home Office,243,2,14964.29,2,1,2,5,Needs Attention
+128,Mikael Svensson,Home Office,240,4,6921.87,2,2,1,5,Potential Loyalists
+442,Nils Persson,Home Office,236,2,14377.37,2,1,2,5,Needs Attention
+356,Helena Johansson,Corporate,233,5,9899.38,2,2,1,5,Potential Loyalists
+800,Maria Karlsson,Home Office,224,1,17858.25,2,1,2,5,Needs Attention
+247,Mikael Persson,Corporate,222,4,8609.32,2,2,1,5,Potential Loyalists
+264,Peter Pettersson,Home Office,221,5,8914.37,2,2,1,5,Potential Loyalists
+309,Peter Jonsson,Home Office,216,5,9935.94,2,2,1,5,Potential Loyalists
+728,Karin Berg,Home Office,213,2,19429.73,2,1,2,5,Needs Attention
+511,Peter Nilsson,Home Office,208,4,10248.05,2,2,1,5,Potential Loyalists
+834,Peter Karlsson,Home Office,191,2,12175.14,2,1,2,5,Needs Attention
+725,Peter Olsson,Home Office,187,2,13158.45,2,1,2,5,Needs Attention
+852,Karin Gustafsson,Home Office,176,2,11126.98,2,1,2,5,Needs Attention
+904,Karin Nilsson,Home Office,158,4,10119.72,2,2,1,5,Potential Loyalists
+983,Karl Pettersson,Home Office,150,2,9110.66,3,1,1,5,Recent Customers
+235,Sara Lindstrom,Home Office,143,1,9897.26,3,1,1,5,Recent Customers
+780,Peter Andersson,Home Office,139,2,9496.05,3,1,1,5,Recent Customers
+56,Lars Johansson,Home Office,135,3,7466.36,3,1,1,5,Recent Customers
+302,Helena Gustafsson,Consumer,130,3,3827.68,3,1,1,5,Recent Customers
+741,Mikael Berg,Home Office,122,3,6741.19,3,1,1,5,Recent Customers
+695,Lina Pettersson,Corporate,121,3,1665.68,3,1,1,5,Recent Customers
+575,Karin Andersson,Home Office,118,1,9493.13,3,1,1,5,Recent Customers
+823,Karl Gustafsson,Corporate,118,3,3673.98,3,1,1,5,Recent Customers
+155,Erik Andersson,Home Office,110,2,6638.15,3,1,1,5,Recent Customers
+548,Erik Olsson,Home Office,107,1,3200.34,3,1,1,5,Recent Customers
+775,Sara Svensson,Home Office,102,1,6310.71,3,1,1,5,Recent Customers
+49,Anders Johansson,Home Office,101,2,7914.5,3,1,1,5,Recent Customers
+711,Emma Larsson,Consumer,95,3,5032.8,3,1,1,5,Recent Customers
+87,Karin Lindstrom,Home Office,90,2,9170.06,3,1,1,5,Recent Customers
+939,Lars Karlsson,Corporate,84,2,3284.95,3,1,1,5,Recent Customers
+249,Karin Andersson,Home Office,82,3,5408.12,3,1,1,5,Recent Customers
+239,Maria Larsson,Corporate,80,2,8109.85,3,1,1,5,Recent Customers
+150,Maria Svensson,Home Office,68,1,2633.67,3,1,1,5,Recent Customers
+965,Lina Berg,Home Office,67,2,6307.34,3,1,1,5,Recent Customers
+994,Maria Gustafsson,Corporate,67,3,1383.59,3,1,1,5,Recent Customers
+502,Mikael Nilsson,Home Office,66,2,7454.51,3,1,1,5,Recent Customers
+275,Lars Larsson,Home Office,63,1,5080.41,3,1,1,5,Recent Customers
+866,Anders Olsson,Home Office,58,3,8186.53,3,1,1,5,Recent Customers
+406,Helena Karlsson,Home Office,1046,1,16879.43,1,1,2,4,Needs Attention
+838,Maria Jonsson,Home Office,977,1,12079.56,1,1,2,4,Needs Attention
+480,Emma Olsson,Home Office,911,1,12794.57,1,1,2,4,Needs Attention
+540,Nils Persson,Home Office,906,1,11835.31,1,1,2,4,Needs Attention
+999,Nils Persson,Home Office,855,1,17331.31,1,1,2,4,Needs Attention
+739,Peter Gustafsson,Home Office,845,1,12731.94,1,1,2,4,Needs Attention
+712,Mikael Nilsson,Home Office,828,2,17951.95,1,1,2,4,Needs Attention
+408,Lars Svensson,Home Office,773,2,17399.31,1,1,2,4,Needs Attention
+562,Johan Nilsson,Home Office,758,1,12351.29,1,1,2,4,Needs Attention
+94,Karin Nilsson,Home Office,755,1,12090.87,1,1,2,4,Needs Attention
+670,Karin Karlsson,Home Office,744,2,17379.68,1,1,2,4,Needs Attention
+563,Ingrid Gustafsson,Home Office,707,1,12485.99,1,1,2,4,Needs Attention
+332,Ingrid Eriksson,Consumer,688,4,6096.75,1,2,1,4,Needs Attention
+25,Magnus Lindstrom,Home Office,678,2,18964.26,1,1,2,4,Needs Attention
+451,Emma Holm,Home Office,668,1,11360.18,1,1,2,4,Needs Attention
+321,Anna Andersson,Home Office,646,2,15858.09,1,1,2,4,Needs Attention
+429,Lina Eriksson,Home Office,641,2,15174.29,1,1,2,4,Needs Attention
+271,Peter Andersson,Home Office,634,1,10733.23,1,1,2,4,Needs Attention
+855,Erik Nilsson,Home Office,600,2,12843.47,1,1,2,4,Needs Attention
+291,Magnus Berg,Corporate,567,3,9847.51,1,2,1,4,Needs Attention
+456,Helena Johansson,Home Office,554,4,7755.16,1,2,1,4,Needs Attention
+908,Karin Persson,Home Office,533,2,12937.92,1,1,2,4,Needs Attention
+621,Ingrid Lindstrom,Corporate,500,4,9595.72,1,2,1,4,Needs Attention
+757,Lars Lindstrom,Home Office,482,2,11754.09,1,1,2,4,Needs Attention
+884,Mikael Holm,Home Office,476,1,14846.1,1,1,2,4,Needs Attention
+927,Peter Berg,Corporate,472,2,13814.14,1,1,2,4,Needs Attention
+28,Helena Johansson,Corporate,463,2,19789.19,1,1,2,4,Needs Attention
+842,Erik Svensson,Corporate,453,4,2958.87,1,2,1,4,Needs Attention
+30,Helena Berg,Home Office,451,2,19048.71,1,1,2,4,Needs Attention
+844,Emma Karlsson,Home Office,431,2,10922.79,1,1,2,4,Needs Attention
+808,Erik Pettersson,Consumer,415,5,5152.67,1,2,1,4,Needs Attention
+597,Anna Holm,Home Office,407,2,18283.76,1,1,2,4,Needs Attention
+846,Helena Persson,Home Office,392,1,18984.96,1,1,2,4,Needs Attention
+281,Emma Nilsson,Corporate,369,4,7518.34,1,2,1,4,Needs Attention
+798,Magnus Berg,Home Office,365,4,6310.46,1,2,1,4,Needs Attention
+141,Helena Andersson,Corporate,363,4,2253.69,1,2,1,4,Needs Attention
+382,Maria Gustafsson,Home Office,337,2,18554.47,1,1,2,4,Needs Attention
+194,Lina Johansson,Corporate,337,4,4468.95,1,2,1,4,Needs Attention
+66,Karin Svensson,Consumer,334,3,9796.93,1,2,1,4,Needs Attention
+716,Erik Pettersson,Consumer,331,4,8724.57,1,2,1,4,Needs Attention
+353,Anna Eriksson,Home Office,327,1,518.91,2,1,1,4,Needs Attention
+146,Lars Karlsson,Consumer,325,3,4100.82,2,1,1,4,Needs Attention
+777,Nils Karlsson,Home Office,309,1,2794.12,2,1,1,4,Needs Attention
+806,Karin Olsson,Home Office,304,1,6138.1,2,1,1,4,Needs Attention
+85,Karin Pettersson,Home Office,302,2,1000.12,2,1,1,4,Needs Attention
+558,Magnus Gustafsson,Home Office,300,1,779.04,2,1,1,4,Needs Attention
+106,Sofia Eriksson,Corporate,299,2,8309.78,2,1,1,4,Needs Attention
+746,Anna Andersson,Home Office,296,3,7695.45,2,1,1,4,Needs Attention
+701,Sofia Pettersson,Home Office,294,3,2392.29,2,1,1,4,Needs Attention
+230,Maria Berg,Home Office,290,2,5199.84,2,1,1,4,Needs Attention
+698,Karl Pettersson,Home Office,289,2,1515.72,2,1,1,4,Needs Attention
+982,Emma Lindstrom,Home Office,286,1,4775.09,2,1,1,4,Needs Attention
+35,Erik Andersson,Home Office,282,1,279.74,2,1,1,4,Needs Attention
+18,Johan Nilsson,Home Office,281,1,9774.36,2,1,1,4,Needs Attention
+50,Anna Johansson,Corporate,277,3,6023.81,2,1,1,4,Needs Attention
+754,Sofia Andersson,Corporate,274,2,6224.37,2,1,1,4,Needs Attention
+508,Lars Eriksson,Home Office,272,2,1926.11,2,1,1,4,Needs Attention
+518,Emma Berg,Home Office,258,2,1517.11,2,1,1,4,Needs Attention
+761,Sofia Johansson,Corporate,239,1,1153.66,2,1,1,4,Needs Attention
+744,Nils Lindstrom,Home Office,238,3,3479.49,2,1,1,4,Needs Attention
+454,Johan Johansson,Home Office,235,1,181.44,2,1,1,4,Needs Attention
+759,Karl Svensson,Home Office,229,2,8580.6,2,1,1,4,Needs Attention
+702,Sara Svensson,Consumer,209,3,7465.39,2,1,1,4,Needs Attention
+431,Karl Jonsson,Corporate,208,3,7251.45,2,1,1,4,Needs Attention
+428,Sofia Eriksson,Home Office,206,1,172.88,2,1,1,4,Needs Attention
+766,Peter Pettersson,Home Office,204,2,1222.29,2,1,1,4,Needs Attention
+101,Johan Nilsson,Home Office,203,2,2737.79,2,1,1,4,Needs Attention
+102,Lars Olsson,Corporate,203,3,9045.25,2,1,1,4,Needs Attention
+631,Karl Jonsson,Corporate,194,3,8148.22,2,1,1,4,Needs Attention
+543,Peter Pettersson,Home Office,192,2,4321.97,2,1,1,4,Needs Attention
+122,Maria Olsson,Home Office,191,2,4823.7,2,1,1,4,Needs Attention
+326,Nils Larsson,Corporate,191,2,5997.07,2,1,1,4,Needs Attention
+198,Peter Johansson,Corporate,188,3,8994.69,2,1,1,4,Needs Attention
+914,Lina Larsson,Home Office,186,3,7853.03,2,1,1,4,Needs Attention
+238,Magnus Nilsson,Home Office,174,2,966.87,2,1,1,4,Needs Attention
+343,Magnus Pettersson,Home Office,173,1,9378.98,2,1,1,4,Needs Attention
+27,Sara Lindstrom,Home Office,172,1,2087.9,2,1,1,4,Needs Attention
+626,Emma Karlsson,Home Office,160,1,4273.87,2,1,1,4,Needs Attention
+75,Sofia Nilsson,Home Office,160,2,9842.19,2,1,1,4,Needs Attention
+224,Magnus Gustafsson,Corporate,160,3,9539.3,2,1,1,4,Needs Attention
+669,Magnus Persson,Home Office,159,2,4473.13,2,1,1,4,Needs Attention
+694,Maria Johansson,Home Office,156,2,7786.8,2,1,1,4,Needs Attention
+438,Anders Lindstrom,Home Office,1093,1,78.15,1,1,1,3,Needs Attention
+184,Maria Persson,Home Office,1089,1,5126.93,1,1,1,3,Needs Attention
+664,Nils Holm,Home Office,1072,1,205.33,1,1,1,3,Needs Attention
+307,Erik Larsson,Corporate,1034,1,1412.17,1,1,1,3,Needs Attention
+80,Anders Eriksson,Home Office,1032,2,3029.0,1,1,1,3,Needs Attention
+253,Johan Olsson,Home Office,1021,1,3743.66,1,1,1,3,Needs Attention
+731,Lina Karlsson,Home Office,974,2,3713.16,1,1,1,3,Needs Attention
+539,Helena Karlsson,Home Office,969,2,6606.55,1,1,1,3,Needs Attention
+960,Anders Johansson,Corporate,952,2,3646.6,1,1,1,3,Needs Attention
+684,Sara Berg,Home Office,952,2,4488.91,1,1,1,3,Needs Attention
+288,Lina Lindstrom,Home Office,949,1,207.64,1,1,1,3,Needs Attention
+372,Helena Karlsson,Home Office,921,2,9043.49,1,1,1,3,Needs Attention
+686,Peter Karlsson,Home Office,918,1,296.58,1,1,1,3,Needs Attention
+354,Emma Berg,Home Office,917,1,2992.6,1,1,1,3,Needs Attention
+767,Erik Svensson,Home Office,898,1,2494.84,1,1,1,3,Needs Attention
+465,Helena Berg,Home Office,895,1,1954.48,1,1,1,3,Needs Attention
+138,Anna Svensson,Home Office,890,1,10479.82,1,1,1,3,Needs Attention
+668,Lars Olsson,Corporate,857,2,1700.73,1,1,1,3,Needs Attention
+83,Lina Svensson,Home Office,855,1,2189.2,1,1,1,3,Needs Attention
+707,Helena Holm,Home Office,855,1,2562.51,1,1,1,3,Needs Attention
+193,Maria Nilsson,Home Office,838,2,4503.87,1,1,1,3,Needs Attention
+398,Anders Karlsson,Home Office,829,2,2193.73,1,1,1,3,Needs Attention
+53,Lars Olsson,Home Office,825,2,1297.02,1,1,1,3,Needs Attention
+998,Karl Svensson,Consumer,804,2,5635.8,1,1,1,3,Needs Attention
+816,Karin Holm,Home Office,801,1,9654.4,1,1,1,3,Needs Attention
+935,Ingrid Larsson,Corporate,787,2,5944.83,1,1,1,3,Needs Attention
+173,Peter Svensson,Corporate,787,3,5431.86,1,1,1,3,Needs Attention
+598,Sara Persson,Home Office,779,1,3595.06,1,1,1,3,Needs Attention
+245,Emma Larsson,Home Office,773,2,2483.77,1,1,1,3,Needs Attention
+95,Ingrid Nilsson,Corporate,749,2,7761.87,1,1,1,3,Needs Attention
+830,Anders Holm,Home Office,746,2,5713.44,1,1,1,3,Needs Attention
+330,Lars Persson,Home Office,736,2,285.33,1,1,1,3,Needs Attention
+229,Magnus Eriksson,Home Office,724,1,297.0,1,1,1,3,Needs Attention
+516,Mikael Pettersson,Home Office,718,1,7490.66,1,1,1,3,Needs Attention
+674,Nils Holm,Home Office,699,1,873.46,1,1,1,3,Needs Attention
+154,Anna Holm,Home Office,688,2,1569.9,1,1,1,3,Needs Attention
+629,Lars Johansson,Home Office,680,1,327.13,1,1,1,3,Needs Attention
+909,Lina Eriksson,Home Office,670,1,637.09,1,1,1,3,Needs Attention
+458,Magnus Berg,Home Office,668,1,162.89,1,1,1,3,Needs Attention
+715,Sara Johansson,Home Office,660,2,6022.62,1,1,1,3,Needs Attention
+506,Peter Lindstrom,Home Office,653,1,39.8,1,1,1,3,Needs Attention
+959,Sofia Larsson,Home Office,639,2,361.53,1,1,1,3,Needs Attention
+880,Ingrid Eriksson,Home Office,630,1,866.0,1,1,1,3,Needs Attention
+22,Mikael Svensson,Home Office,630,1,7324.48,1,1,1,3,Needs Attention
+61,Maria Holm,Home Office,614,1,4665.71,1,1,1,3,Needs Attention
+23,Ingrid Lindstrom,Home Office,606,1,10339.66,1,1,1,3,Needs Attention
+566,Maria Nilsson,Home Office,604,2,7299.12,1,1,1,3,Needs Attention
+790,Ingrid Larsson,Home Office,603,2,1418.12,1,1,1,3,Needs Attention
+338,Peter Pettersson,Corporate,593,1,2941.4,1,1,1,3,Needs Attention
+189,Mikael Persson,Home Office,587,1,688.95,1,1,1,3,Needs Attention
+791,Emma Svensson,Home Office,580,2,3762.76,1,1,1,3,Needs Attention
+726,Johan Nilsson,Home Office,579,2,1870.66,1,1,1,3,Needs Attention
+753,Magnus Nilsson,Home Office,574,1,4895.73,1,1,1,3,Needs Attention
+472,Sara Johansson,Corporate,572,2,6423.92,1,1,1,3,Needs Attention
+159,Emma Larsson,Home Office,571,1,91.48,1,1,1,3,Needs Attention
+163,Anders Svensson,Home Office,568,1,1752.92,1,1,1,3,Needs Attention
+805,Mikael Svensson,Home Office,565,2,5662.18,1,1,1,3,Needs Attention
+337,Lars Karlsson,Home Office,561,2,8821.3,1,1,1,3,Needs Attention
+789,Karl Gustafsson,Home Office,552,1,2558.8,1,1,1,3,Needs Attention
+696,Mikael Pettersson,Corporate,551,2,2622.14,1,1,1,3,Needs Attention
+16,Lars Nilsson,Home Office,540,1,485.84,1,1,1,3,Needs Attention
+119,Lina Berg,Home Office,535,3,1843.4,1,1,1,3,Needs Attention
+649,Lars Larsson,Home Office,529,1,3041.45,1,1,1,3,Needs Attention
+305,Sara Andersson,Home Office,525,2,5111.94,1,1,1,3,Needs Attention
+966,Erik Lindstrom,Home Office,518,2,6649.8,1,1,1,3,Needs Attention
+986,Nils Lindstrom,Home Office,516,2,1914.86,1,1,1,3,Needs Attention
+471,Johan Lindstrom,Home Office,508,2,9347.84,1,1,1,3,Needs Attention
+367,Karl Karlsson,Home Office,500,2,4864.22,1,1,1,3,Needs Attention
+236,Maria Olsson,Home Office,495,2,8307.29,1,1,1,3,Needs Attention
+509,Karl Pettersson,Home Office,495,3,8946.39,1,1,1,3,Needs Attention
+318,Karl Andersson,Corporate,492,1,7545.19,1,1,1,3,Needs Attention
+928,Ingrid Karlsson,Home Office,491,2,3198.49,1,1,1,3,Needs Attention
+564,Lina Nilsson,Home Office,485,2,5082.79,1,1,1,3,Needs Attention
+742,Emma Andersson,Home Office,485,3,8613.95,1,1,1,3,Needs Attention
+84,Nils Jonsson,Home Office,478,2,10104.78,1,1,1,3,Needs Attention
+559,Sara Jonsson,Home Office,467,2,5951.97,1,1,1,3,Needs Attention
+379,Anders Nilsson,Home Office,467,2,8300.93,1,1,1,3,Needs Attention
+978,Lina Andersson,Home Office,461,3,8616.86,1,1,1,3,Needs Attention
+922,Lars Holm,Home Office,427,1,3087.49,1,1,1,3,Needs Attention
+204,Peter Larsson,Home Office,422,1,4726.6,1,1,1,3,Needs Attention
+473,Karl Gustafsson,Home Office,420,2,591.54,1,1,1,3,Needs Attention
+381,Karl Persson,Home Office,416,2,2382.73,1,1,1,3,Needs Attention
+749,Sofia Persson,Home Office,392,1,1941.27,1,1,1,3,Needs Attention
+671,Maria Lindstrom,Home Office,385,2,10509.25,1,1,1,3,Needs Attention
+334,Helena Johansson,Home Office,382,3,9670.22,1,1,1,3,Needs Attention
+92,Karin Holm,Home Office,381,2,6305.73,1,1,1,3,Needs Attention
+177,Anna Karlsson,Home Office,380,2,9021.67,1,1,1,3,Needs Attention
+874,Magnus Eriksson,Home Office,377,2,8932.47,1,1,1,3,Needs Attention
+384,Lars Larsson,Home Office,375,3,3778.51,1,1,1,3,Needs Attention
+317,Karin Andersson,Home Office,374,2,7652.01,1,1,1,3,Needs Attention
+550,Lars Larsson,Home Office,372,2,3325.47,1,1,1,3,Needs Attention
+89,Emma Pettersson,Corporate,372,3,8937.61,1,1,1,3,Needs Attention
+176,Nils Olsson,Home Office,364,1,1211.8,1,1,1,3,Needs Attention
+389,Ingrid Holm,Corporate,362,2,2959.36,1,1,1,3,Needs Attention
+197,Johan Pettersson,Home Office,361,1,634.89,1,1,1,3,Needs Attention
+718,Lars Berg,Corporate,353,2,4124.99,1,1,1,3,Needs Attention
+587,Sara Andersson,Home Office,346,2,5012.55,1,1,1,3,Needs Attention
+578,Sara Karlsson,Home Office,343,1,971.61,1,1,1,3,Needs Attention
+929,Karin Svensson,Home Office,343,2,275.46,1,1,1,3,Needs Attention
+921,Lars Nilsson,Corporate,343,3,8092.42,1,1,1,3,Needs Attention
+727,Karin Pettersson,Home Office,342,2,8882.96,1,1,1,3,Needs Attention
+449,Helena Jonsson,Home Office,336,2,2965.21,1,1,1,3,Needs Attention
+152,Peter Andersson,Home Office,335,1,10537.59,1,1,1,3,Needs Attention

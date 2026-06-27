@@ -1,0 +1,7 @@
+year,customer_type,orders,customers,total_revenue,avg_item_revenue
+2021,New Customer,750,750,3526388.35,1579.22
+2021,Repeat Customer,889,456,4152308.89,1558.09
+2022,New Customer,168,168,877765.63,1752.03
+2022,Repeat Customer,1509,685,7087207.65,1563.12
+2023,New Customer,49,49,226123.87,1592.42
+2023,Repeat Customer,1635,729,7567463.72,1543.44

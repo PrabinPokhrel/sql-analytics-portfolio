@@ -1,0 +1,5 @@
+ship_mode,total_orders,avg_days_to_ship,min_days,max_days,total_revenue,pct_of_revenue
+Same Day,3912,1.0,0,2,6009729.66,25.6
+First Class,3695,3.0,2,4,5692644.88,24.3
+Second Class,3571,4.0,3,5,5797250.72,24.7
+Standard Class,3800,6.0,5,7,5937632.85,25.3
